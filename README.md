@@ -59,4 +59,12 @@ Ahora que necesitamos las dependencias instalamos todo
 uv add psycopg[binary]
 ```
 Coprobamos 123 de setting con uv run python manage.py check
+Creamos una clave aleatoria para render
+```bash
+uv run python -c "from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())"
+```
+# Enviroment variables
+Recordar que debe cuadrar lo que hay en settings con lo que hay en render
 
+# Django templates
+creamos templates en la app django(hidrologia) con los html
