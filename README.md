@@ -68,3 +68,6 @@ Recordar que debe cuadrar lo que hay en settings con lo que hay en render
 
 # Django templates
 creamos templates en la app django(hidrologia) con los html
+
+# Geo pandas
+Necesario para nuestro csv que tiene geometrias multistring
